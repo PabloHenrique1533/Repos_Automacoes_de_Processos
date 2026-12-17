@@ -1,0 +1,1 @@
+28207d7b2086c782b616920d6df8d1c79e0975c7d8f87f5ea0f26173eddcf51f  windows/desligar_v2.ps1
