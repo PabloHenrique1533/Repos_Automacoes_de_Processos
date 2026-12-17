@@ -1,0 +1,2 @@
+647a92ded559f4c00808e50f778c60950cae4e44475888c492996fd743b6c889  linux/desligamento_linux_ti_v12.sh
+91a7cb973ac7edc1e3cc715725960fc52faad870a8f6766ec0ec817b9ccaffe2  windows/desligar.ps1
